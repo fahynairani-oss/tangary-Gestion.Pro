@@ -1,0 +1,6 @@
+{
+  "name": "Tangary Gestion.Pro",
+  "description": "Système intégré hors ligne de gestion personnelle, financière multi-organisations, projets, planification et sécurité par Tangary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
